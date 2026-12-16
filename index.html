@@ -235,11 +235,36 @@
         </div>
       </section>
 
-      <!-- NHÓM 3: THI THỬ & HƯỚNG DẪN (TÔNG CHÀM / TÍM NHẠT) -->
+      <!-- NHÓM 3: ÔN TẬP, THI THỬ & HƯỚNG DẪN (TÔNG CHÀM / TÍM NHẠT) -->
       <section class="rounded-3xl bg-indigo-50/85 border border-indigo-200/80 p-4 sm:p-6">
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
 
-          <!-- 6. Thi Thử Trắc Nghiệm -->
+          <!-- 6. Ôn Tập Trắc Nghiệm -->
+          <a
+            id="link-on-tap-trac-nghiem"
+            href="https://tracnghiemthcb.hienvi.xyz/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="group bg-white rounded-2xl p-6 shadow-card border border-indigo-200/70 hover:border-indigo-600 hover:-translate-y-1 transition-all duration-200 flex flex-col items-center text-center"
+          >
+            <div class="w-20 h-20 sm:w-24 sm:h-24 rounded-2xl bg-indigo-100/75 border border-indigo-200 p-3 flex items-center justify-center mb-4 group-hover:scale-105 transition">
+              <img
+                src="https://lh3.googleusercontent.com/d/1A-UFQKTgf8qxWyVqZ2OAGMsfBWuyFoqt"
+                onerror="this.onerror=null;this.src='https://drive.google.com/thumbnail?id=1A-UFQKTgf8qxWyVqZ2OAGMsfBWuyFoqt&sz=w400';"
+                alt="Ôn tập trắc nghiệm"
+                class="w-full h-full object-contain"
+              />
+            </div>
+            <h2 class="font-display font-extrabold text-lg sm:text-xl text-navy-950 group-hover:text-indigo-700 transition">
+              Ôn Tập Trắc Nghiệm
+            </h2>
+            <div class="mt-4 pt-3 border-t border-indigo-100 w-full flex items-center justify-center gap-1.5 text-xs sm:text-sm font-bold text-indigo-700">
+              <span>Truy cập ngay</span>
+              <svg class="w-4 h-4 group-hover:translate-x-1 transition" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+            </div>
+          </a>
+
+          <!-- 7. Thi Thử Trắc Nghiệm -->
           <a
             id="link-thi-thu-trac-nghiem"
             href="http://lmsttth.hcmute.edu.vn/login/index.php"
@@ -264,7 +289,7 @@
             </div>
           </a>
 
-          <!-- 7. Hướng Dẫn Thi Thử Trắc Nghiệm -->
+          <!-- 8. Hướng Dẫn Thi Thử Trắc Nghiệm -->
           <a
             id="link-huong-dan-thi-thu"
             href="https://drive.google.com/file/d/1nYb60R9HYTXwET1v2FWrjh-akanQPCZZ/view?usp=sharing"
@@ -369,6 +394,7 @@
       baiThucHanh: "https://docs.google.com/document/d/1PSFGRf1LWkRCGkKCxgoGUnG1S3PEZkrI/edit?usp=sharing&ouid=115356530274911342714&rtpof=true&sd=true",
       hinhAnhThucHanh: "https://drive.google.com/drive/folders/1IfbePBBsPLllZvCZ20w3Sdr3iub9E57R?usp=sharing",
       taiLieuOnTap: "https://drive.google.com/drive/folders/1kShEtvjLfNdVt6JB5nhrDXBeMoEx1CSp?usp=sharing",
+      onTapTracNghiem: "https://tracnghiemthcb.hienvi.xyz/",
       thiThuTracNghiem: "http://lmsttth.hcmute.edu.vn/login/index.php",
       huongDanThiThu: "https://drive.google.com/file/d/1nYb60R9HYTXwET1v2FWrjh-akanQPCZZ/view?usp=sharing"
     };
@@ -378,6 +404,7 @@
     document.getElementById("link-bai-thuc-hanh").href = LINKS.baiThucHanh;
     document.getElementById("link-hinh-anh-thuc-hanh").href = LINKS.hinhAnhThucHanh;
     document.getElementById("link-tai-lieu-on-tap").href = LINKS.taiLieuOnTap;
+    document.getElementById("link-on-tap-trac-nghiem").href = LINKS.onTapTracNghiem;
     document.getElementById("link-thi-thu-trac-nghiem").href = LINKS.thiThuTracNghiem;
     document.getElementById("link-huong-dan-thi-thu").href = LINKS.huongDanThiThu;
   </script>
