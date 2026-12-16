@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ôn Thi Chứng Chỉ Ứng Dụng CNTT Cơ Bản</title>
+  <link rel="icon" type="image/png" href="https://lh3.googleusercontent.com/d/1vRtg18kQ5a2Sinnm4JFs-iCe3gOfR_5U" />
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Be Vietnam Pro"', 'sans-serif'],
+            display: ['"Plus Jakarta Sans"', '"Be Vietnam Pro"', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              950: '#020B1A',
+              900: '#051530',
+              800: '#0A224A',
+            },
+            brand: {
+              blue: '#026BEE',
+              deep: '#0440B9',
+              cyan: '#11C5FB',
+              sky: '#47D4FA',
+              silver: '#DCE3EC',
+              bg: '#F4F7FB',
+            }
+          },
+          boxShadow: {
+            'neon': '0 0 22px rgba(17, 197, 251, 0.32)',
+            'neon-sm': '0 0 12px rgba(71, 212, 250, 0.25)',
+            'card': '0 10px 30px -5px rgba(2, 11, 26, 0.06), 0 4px 12px -2px rgba(2, 107, 238, 0.04)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    .tech-grid-bg {
+      background-color: #020B1A;
+      background-image:
+        radial-gradient(circle at 82% 18%, rgba(17, 197, 251, 0.22) 0%, transparent 45%),
+        radial-gradient(circle at 12% 85%, rgba(2, 107, 238, 0.28) 0%, transparent 50%),
+        linear-gradient(rgba(71, 212, 250, 0.06) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(71, 212, 250, 0.06) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 32px 32px, 32px 32px;
+    }
+
+    .footer-tech-bg {
+      background-color: #032B7A;
+      background-image:
+        radial-gradient(circle at 50% 0%, rgba(17, 197, 251, 0.25) 0%, transparent 65%),
+        linear-gradient(rgba(71, 212, 250, 0.08) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(71, 212, 250, 0.08) 1px, transparent 1px);
+      background-size: 100% 100%, 28px 28px, 28px 28px;
+    }
+  </style>
+</head>
+<body class="bg-brand-bg text-navy-950 antialiased min-h-screen flex flex-col justify-between selection:bg-brand-cyan selection:text-navy-950">
+
+  <div>
+    <!-- ==================== 1. HERO BANNER ==================== -->
+    <section id="top" class="relative tech-grid-bg text-white overflow-hidden">
+      <div class="absolute inset-0 opacity-20 pointer-events-none">
+        <img
+          src="https://lh3.googleusercontent.com/d/1tHbUWAnYm8ANqMM57FUditLvDJ9h3auA"
+          onerror="this.onerror=null;this.src='https://drive.google.com/thumbnail?id=1tHbUWAnYm8ANqMM57FUditLvDJ9h3auA&sz=w1600';"
+          alt=""
+          class="w-full h-full object-cover"
+        />
+      </div>
+      <div class="absolute inset-0 bg-gradient-to-b from-navy-950/60 via-navy-950/75 to-navy-950 pointer-events-none"></div>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 text-center">
+        <h1 class="font-display font-extrabold text-2xl sm:text-4xl lg:text-5xl leading-tight tracking-tight max-w-4xl mx-auto">
+          Ôn Thi Chứng Chỉ <br class="sm:hidden" />
+          <span class="bg-gradient-to-r from-white via-brand-sky to-brand-cyan bg-clip-text text-transparent">
+            Ứng Dụng Công Nghệ Thông Tin Cơ Bản
+          </span>
+        </h1>
+      </div>
+    </section>
+
+    <!-- ==================== 2. CỤM TIỆN ÍCH CHÍNH (PHÂN NHÓM MÀU NHẸ, KHÔNG TIÊU ĐỀ NHÓM) ==================== -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 space-y-6 sm:space-y-8">
+
+      <!-- NHÓM 1: LỚP HỌC & ĐIỂM DANH (TÔNG XANH DƯƠNG NHẠT) -->
+      <section class="rounded-3xl bg-sky-50/90 border border-sky-200/80 p-4 sm:p-6">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
+          
+          <!-- 1. Học Trực Tuyến -->
+          <a
+            id="link-hoc-truc-tuyen"
+            href="https://meet.google.com/meet/dvv-jhur-jjh"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="group bg-white rounded-2xl p-6 shadow-card border border-sky-200/70 hover:border-brand-blue hover:-translate-y-1 transition-all duration-200 flex flex-col items-center text-center"
+          >
+            <div class="w-20 h-20 sm:w-24 sm:h-24 rounded-2xl bg-sky-100/80 border border-sky-200 p-3 flex items-center justify-center mb-4 group-hover:scale-105 transition">
+              <img
+                src="https://lh3.googleusercontent.com/d/1cA7Z65UPXF8mgmmNThac1udgm-EWsgdp"
+                onerror="this.onerror=null;this.src='https://drive.google.com/thumbnail?id=1cA7Z65UPXF8mgmmNThac1udgm-EWsgdp&sz=w400';"
+                alt="Học trực tuyến"
+                class="w-full h-full object-contain"
+              />
+            </div>
+            <h2 class="font-display font-extrabold text-lg sm:text-xl text-navy-950 group-hover:text-brand-blue transition">
+              Học Trực Tuyến
+            </h2>
+            <div class="mt-4 pt-3 border-t border-sky-100 w-full flex items-center justify-center gap-1.5 text-xs sm:text-sm font-bold text-brand-blue">
+              <span>Truy cập ngay</span>
+              <svg class="w-4 h-4 group-hover:translate-x-1 transition" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+            </div>
+          </a>
+
+          <!-- 2. Mở Điểm Danh -->
+          <a
+            id="link-diem-danh"
+            href="https://docs.google.com/spreadsheets/d/14nk_eWb2JK8tBoJfobv2YNNeshsA9v-UFo_s6EMbuhU/edit?usp=sharing"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="group bg-white rounded-2xl p-6 shadow-card border border-sky-200/70 hover:border-brand-blue hover:-translate-y-1 transition-all duration-200 flex flex-col items-center text-center"
+          >
+            <div class="w-20 h-20 sm:w-24 sm:h-24 rounded-2xl bg-sky-100/80 border border-sky-200 p-3 flex items-center justify-center mb-4 group-hover:scale-105 transition">
+              <img
+                src="https://lh3.googleusercontent.com/d/195E9a-8nWAc1jzcrc2A6IgyX5y9qXw19"
+                onerror="this.onerror=null;this.src='https://drive.google.com/thumbnail?id=195E9a-8nWAc1jzcrc2A6IgyX5y9qXw19&sz=w400';"
+                alt="Mở điểm danh"
+                class="w-full h-full object-contain"
+              />
+            </div>
+            <h2 class="font-display font-extrabold text-lg sm:text-xl text-navy-950 group-hover:text-brand-blue transition">
+              Mở Điểm Danh
+            </h2>
+            <div class="mt-4 pt-3 border-t border-sky-100 w-full flex items-center justify-center gap-1.5 text-xs sm:text-sm font-bold text-brand-blue">
+              <span>Truy cập ngay</span>
+              <svg class="w-4 h-4 group-hover:translate-x-1 transition" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+            </div>
+          </a>
+
+        </div>
+      </section>
+
+      <!-- NHÓM 2: TÀI LIỆU & THỰC HÀNH (TÔNG XANH NGỌC NHẠT) -->
+      <section class="rounded-3xl bg-emerald-50/85 border border-emerald-200/80 p-4 sm:p-6">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
+
+          <!-- 3. Mở Bài Thực Hành -->
+          <a
+            id="link-bai-thuc-hanh"
+            href="https://docs.google.com/document/d/1PSFGRf1LWkRCGkKCxgoGUnG1S3PEZkrI/edit?usp=sharing&ouid=115356530274911342714&rtpof=true&sd=true"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="group bg-white rounded-2xl p-6 shadow-card border border-emerald-200/70 hover:border-emerald-600 hover:-translate-y-1 transition-all duration-200 flex flex-col items-center text-center"
+          >
+            <div class="w-20 h-20 sm:w-24 sm:h-24 rounded-2xl bg-emerald-100/75 border border-emerald-200 p-3 flex items-center justify-center mb-4 group-hover:scale-105 transition">
+              <img
+                src="https://lh3.googleusercontent.com/d/1FrFdbuTXGfJLHTPzWyK5Cf5OCjRskTtp"
+                onerror="this.onerror=null;this.src='https://drive.google.com/thumbnail?id=1FrFdbuTXGfJLHTPzWyK5Cf5OCjRskTtp&sz=w400';"
+                alt="Mở bài thực hành"
+                class="w-full h-full object-contain"
+              />
+            </div>
+            <h2 class="font-display font-extrabold text-lg sm:text-xl text-navy-950 group-hover:text-emerald-700 transition">
+              Mở Bài Thực Hành
+            </h2>
+            <div class="mt-4 pt-3 border-t border-emerald-100 w-full flex items-center justify-center gap-1.5 text-xs sm:text-sm font-bold text-emerald-700">
+              <span>Truy cập ngay</span>
+              <svg class="w-4 h-4 group-hover:translate-x-1 transition" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+            </div>
+          </a>
+
+          <!-- 4. Lấy Hình Ảnh Thực Hành -->
+          <a
+            id="link-hinh-anh-thuc-hanh"
+            href="https://drive.google.com/drive/folders/1IfbePBBsPLllZvCZ20w3Sdr3iub9E57R?usp=sharing"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="group bg-white rounded-2xl p-6 shadow-card border border-emerald-200/70 hover:border-emerald-600 hover:-translate-y-1 transition-all duration-200 flex flex-col items-center text-center"
+          >
+            <div class="w-20 h-20 sm:w-24 sm:h-24 rounded-2xl bg-emerald-100/75 border border-emerald-200 p-3 flex items-center justify-center mb-4 group-hover:scale-105 transition">
+              <img
+                src="https://lh3.googleusercontent.com/d/1u2AnD9CsyHtMAe4NocdlOE3JAS3bAs2Z"
+                onerror="this.onerror=null;this.src='https://drive.google.com/thumbnail?id=1u2AnD9CsyHtMAe4NocdlOE3JAS3bAs2Z&sz=w400';"
+                alt="Lấy hình ảnh thực hành"
+                class="w-full h-full object-contain"
+              />
+            </div>
+            <h2 class="font-display font-extrabold text-lg sm:text-xl text-navy-950 group-hover:text-emerald-700 transition">
+              Lấy Hình Ảnh Thực Hành
+            </h2>
+            <div class="mt-4 pt-3 border-t border-emerald-100 w-full flex items-center justify-center gap-1.5 text-xs sm:text-sm font-bold text-emerald-700">
+              <span>Truy cập ngay</span>
+              <svg class="w-4 h-4 group-hover:translate-x-1 transition" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+            </div>
+          </a>
+
+          <!-- 5. Lấy Tài Liệu Ôn Tập -->
+          <a
+            id="link-tai-lieu-on-tap"
+            href="https://drive.google.com/drive/folders/1kShEtvjLfNdVt6JB5nhrDXBeMoEx1CSp?usp=sharing"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="group bg-white rounded-2xl p-6 shadow-card border border-emerald-200/70 hover:border-emerald-600 hover:-translate-y-1 transition-all duration-200 flex flex-col items-center text-center"
+          >
+            <div class="w-20 h-20 sm:w-24 sm:h-24 rounded-2xl bg-emerald-100/75 border border-emerald-200 p-3 flex items-center justify-center mb-4 group-hover:scale-105 transition">
+              <img
+                src="https://lh3.googleusercontent.com/d/1d8Knuixsj3fEBRkLObhms3_-8hOZQ1s0"
+                onerror="this.onerror=null;this.src='https://drive.google.com/thumbnail?id=1d8Knuixsj3fEBRkLObhms3_-8hOZQ1s0&sz=w400';"
+                alt="Lấy tài liệu ôn tập"
+                class="w-full h-full object-contain"
+              />
+            </div>
+            <h2 class="font-display font-extrabold text-lg sm:text-xl text-navy-950 group-hover:text-emerald-700 transition">
+              Lấy Tài Liệu Ôn Tập
+            </h2>
+            <div class="mt-4 pt-3 border-t border-emerald-100 w-full flex items-center justify-center gap-1.5 text-xs sm:text-sm font-bold text-emerald-700">
+              <span>Truy cập ngay</span>
+              <svg class="w-4 h-4 group-hover:translate-x-1 transition" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+            </div>
+          </a>
+
+        </div>
+      </section>
+
+      <!-- NHÓM 3: THI THỬ & HƯỚNG DẪN (TÔNG CHÀM / TÍM NHẠT) -->
+      <section class="rounded-3xl bg-indigo-50/85 border border-indigo-200/80 p-4 sm:p-6">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
+
+          <!-- 6. Thi Thử Trắc Nghiệm -->
+          <a
+            id="link-thi-thu-trac-nghiem"
+            href="http://lmsttth.hcmute.edu.vn/login/index.php"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="group bg-white rounded-2xl p-6 shadow-card border border-indigo-200/70 hover:border-indigo-600 hover:-translate-y-1 transition-all duration-200 flex flex-col items-center text-center"
+          >
+            <div class="w-20 h-20 sm:w-24 sm:h-24 rounded-2xl bg-indigo-100/75 border border-indigo-200 p-3 flex items-center justify-center mb-4 group-hover:scale-105 transition">
+              <img
+                src="https://lh3.googleusercontent.com/d/195-GdpdNt2zwS6NxeSOJuVjdZPXkko_r"
+                onerror="this.onerror=null;this.src='https://drive.google.com/thumbnail?id=195-GdpdNt2zwS6NxeSOJuVjdZPXkko_r&sz=w400';"
+                alt="Thi thử trắc nghiệm"
+                class="w-full h-full object-contain"
+              />
+            </div>
+            <h2 class="font-display font-extrabold text-lg sm:text-xl text-navy-950 group-hover:text-indigo-700 transition">
+              Thi Thử Trắc Nghiệm
+            </h2>
+            <div class="mt-4 pt-3 border-t border-indigo-100 w-full flex items-center justify-center gap-1.5 text-xs sm:text-sm font-bold text-indigo-700">
+              <span>Truy cập ngay</span>
+              <svg class="w-4 h-4 group-hover:translate-x-1 transition" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+            </div>
+          </a>
+
+          <!-- 7. Hướng Dẫn Thi Thử Trắc Nghiệm -->
+          <a
+            id="link-huong-dan-thi-thu"
+            href="https://drive.google.com/file/d/1nYb60R9HYTXwET1v2FWrjh-akanQPCZZ/view?usp=sharing"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="group bg-white rounded-2xl p-6 shadow-card border border-indigo-200/70 hover:border-indigo-600 hover:-translate-y-1 transition-all duration-200 flex flex-col items-center text-center"
+          >
+            <div class="w-20 h-20 sm:w-24 sm:h-24 rounded-2xl bg-indigo-100/75 border border-indigo-200 p-3 flex items-center justify-center mb-4 group-hover:scale-105 transition">
+              <img
+                src="https://lh3.googleusercontent.com/d/1QQtOE_sMn95UVlgW9glJhEpq7T5_Lpfq"
+                onerror="this.onerror=null;this.src='https://drive.google.com/thumbnail?id=1QQtOE_sMn95UVlgW9glJhEpq7T5_Lpfq&sz=w400';"
+                alt="Hướng dẫn thi thử trắc nghiệm"
+                class="w-full h-full object-contain"
+              />
+            </div>
+            <h2 class="font-display font-extrabold text-lg sm:text-xl text-navy-950 group-hover:text-indigo-700 transition">
+              Hướng Dẫn Thi Thử Trắc Nghiệm
+            </h2>
+            <div class="mt-4 pt-3 border-t border-indigo-100 w-full flex items-center justify-center gap-1.5 text-xs sm:text-sm font-bold text-indigo-700">
+              <span>Truy cập ngay</span>
+              <svg class="w-4 h-4 group-hover:translate-x-1 transition" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+            </div>
+          </a>
+
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- ==================== 3. FOOTER (THÔNG TIN LIÊN HỆ + TRANG HỌC TẬP NỘI BỘ) ==================== -->
+  <footer class="footer-tech-bg border-t border-brand-sky/30 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
+      <div class="flex flex-col lg:flex-row items-center justify-between gap-8">
+        
+        <!-- Cụm trái: Logo + Thông tin liên hệ -->
+        <div class="flex flex-col sm:flex-row items-center text-center sm:text-left gap-5">
+          <div class="w-20 h-20 sm:w-24 sm:h-24 flex items-center justify-center shrink-0">
+            <img
+              src="https://lh3.googleusercontent.com/d/1vRtg18kQ5a2Sinnm4JFs-iCe3gOfR_5U"
+              onerror="this.onerror=null;this.src='https://drive.google.com/thumbnail?id=1vRtg18kQ5a2Sinnm4JFs-iCe3gOfR_5U&sz=w400';"
+              alt="Logo CVH Hiện Ví"
+              class="w-full h-full object-contain drop-shadow"
+            />
+          </div>
+
+          <div class="space-y-1.5">
+            <div class="font-display font-extrabold text-lg sm:text-xl text-white">
+              Liên hệ:
+            </div>
+            <div class="text-sm sm:text-base text-slate-200 font-medium">
+              Giảng viên Công Hiện Ví
+            </div>
+            <div class="text-sm sm:text-base text-slate-200">
+              Email: <a href="mailto:conghienvi@gmail.com" class="font-bold text-brand-sky hover:text-brand-cyan transition">conghienvi@gmail.com</a>
+            </div>
+            <div class="pt-1.5 flex items-center justify-center sm:justify-start gap-3">
+              <a
+                href="tel:0767821219"
+                title="Gọi điện: 0767 821 219"
+                class="w-10 h-10 rounded-full bg-white/10 hover:bg-brand-cyan hover:text-navy-950 border border-brand-sky/40 flex items-center justify-center text-white transition"
+              >
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+              </a>
+              <a
+                href="http://zalo.me/84767821219"
+                target="_blank"
+                rel="noopener noreferrer"
+                title="Zalo: 0767 821 219"
+                class="w-10 h-10 rounded-full bg-white/10 hover:bg-white/25 border border-brand-sky/40 flex items-center justify-center transition p-1.5"
+              >
+                <img
+                  src="https://lh3.googleusercontent.com/d/1oXlqmTdqgtTuDkYvX51EB8lbFFQxz8qY"
+                  onerror="this.onerror=null;this.src='https://upload.wikimedia.org/wikipedia/commons/9/91/Icon_of_Zalo.svg';"
+                  alt="Zalo"
+                  class="w-full h-full object-contain rounded-full"
+                />
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cụm phải: Trang học tập nội bộ -->
+        <div class="text-center lg:text-right space-y-2 border-t lg:border-t-0 pt-6 lg:pt-0 border-white/15 w-full lg:w-auto">
+          <div class="font-display font-extrabold text-xl sm:text-2xl lg:text-3xl tracking-wide uppercase text-white drop-shadow">
+            TRANG HỌC TẬP NỘI BỘ
+          </div>
+          <div class="font-display font-extrabold text-sm sm:text-lg tracking-wide uppercase text-[#FF4D4D] drop-shadow">
+            CHÚC CÁC BẠN HỌC TẬP THẬT TỐT
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== CẤU HÌNH ĐƯỜNG DẪN CÁC NÚT ==================== -->
+  <script>
+    const LINKS = {
+      hocTrucTuyen: "https://meet.google.com/meet/dvv-jhur-jjh",
+      diemDanh: "https://docs.google.com/spreadsheets/d/14nk_eWb2JK8tBoJfobv2YNNeshsA9v-UFo_s6EMbuhU/edit?usp=sharing",
+      baiThucHanh: "https://docs.google.com/document/d/1PSFGRf1LWkRCGkKCxgoGUnG1S3PEZkrI/edit?usp=sharing&ouid=115356530274911342714&rtpof=true&sd=true",
+      hinhAnhThucHanh: "https://drive.google.com/drive/folders/1IfbePBBsPLllZvCZ20w3Sdr3iub9E57R?usp=sharing",
+      taiLieuOnTap: "https://drive.google.com/drive/folders/1kShEtvjLfNdVt6JB5nhrDXBeMoEx1CSp?usp=sharing",
+      thiThuTracNghiem: "http://lmsttth.hcmute.edu.vn/login/index.php",
+      huongDanThiThu: "https://drive.google.com/file/d/1nYb60R9HYTXwET1v2FWrjh-akanQPCZZ/view?usp=sharing"
+    };
+
+    document.getElementById("link-hoc-truc-tuyen").href = LINKS.hocTrucTuyen;
+    document.getElementById("link-diem-danh").href = LINKS.diemDanh;
+    document.getElementById("link-bai-thuc-hanh").href = LINKS.baiThucHanh;
+    document.getElementById("link-hinh-anh-thuc-hanh").href = LINKS.hinhAnhThucHanh;
+    document.getElementById("link-tai-lieu-on-tap").href = LINKS.taiLieuOnTap;
+    document.getElementById("link-thi-thu-trac-nghiem").href = LINKS.thiThuTracNghiem;
+    document.getElementById("link-huong-dan-thi-thu").href = LINKS.huongDanThiThu;
+  </script>
+</body>
+</html>
